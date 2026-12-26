@@ -1,4 +1,4 @@
-# exp_6_study_and_characterization_of_h_plane_tee
+# Exp_6_study_and_characterization_of_h_plane_tee
 
 # Experiment 6 — Study and Characterization of H-Plane Tee
 
@@ -53,9 +53,8 @@ Because of the symmetry of the tee, when power enters the auxiliary arm and the 
 
 ## Observation
 
-<img width="899" height="1379" alt="WhatsApp Image 2026-12-15 at 10 24 15" src="https://github.com/user-attachments/assets/87f60882-bf56-4be7-b6c9-8ad62f20f1c5" />
+<img width="503" height="651" alt="image" src="https://github.com/user-attachments/assets/bdf499be-1651-4479-81f1-f55788c66f70" />
 
----
 
 ## Precautions
 
